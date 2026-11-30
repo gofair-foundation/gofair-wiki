@@ -1,0 +1,39 @@
+---
+title: "GO FAIR Family Day - November 26, 2026"
+categories:
+  - CBP
+  - Event
+  - GFF Fellows
+author: 
+  - name: Marvin Friedl
+    orcid: 0009-0007-7713-900X
+date: 11-10-2026
+image: "/docs/img/GO FAIR Family_1000ppi.png"
+draft: true
+draft-mode: unlinked
+---
+--------------------------------------------------------------------
+![](/docs/img/GO FAIR Family_1000ppi.png){width="50%"}
+-------------------------------------------------------------------
+
+Interested in making FAIR implementation resources easier to find, compare and reuse? Join us!
+
+The RDA FAIR Supporting Resources Working Group (FSR-WG) is hosting an introductory welcome session on December 8, ahead of its 18-month work plan that starts in the new year.
+
+We'll walk through our Statement of Work, planned milestones and four task areas:
+
+🔎 Landscape analysis – map and compare existing FAIR supporting resource collections and initiatives
+🧩 Semantic alignment – developing a shared typology and classification approach
+⚙️ Technical alignment – metadata, machine-readable representations and crosswalks
+🚀 Recommendations and adoption – practical guidance and pathways for communities, registries and funders
+
+Our goal is to develop a shared approach to describing, representing and sharing FAIR Supporting Resources – including standards, tools, templates, services and practices – building on existing community efforts rather than duplicating them.
+Whether you're a researcher, data steward, infrastructure provider, repository or registry developer, or part of a FAIR-related initiative, we'd love to have you involved.
+
+📅 December 8, 2026: | 15:30 UTC
+🔗 [Registration link](https://docs.google.com/forms/d/e/1FAIpQLSeTaJTk6SdVJCjskbPR7lWiJfUsmuU8GVj-hxQ0GZnzq5kalQ/viewform?usp=publish-editor)
+
+RDA FSR-WG Website: [https://www.rd-alliance.org/groups/fair-supporting-resources-working-group-fsr-wg/](https://www.rd-alliance.org/groups/fair-supporting-resources-working-group-fsr-wg/)
+
+RDA FAIR Supporting Resources Working Group Co-Chairs: Mijke Jetten, Barbara Magagna, Reyna Broadhurst, Lyndon Zass, Taoheed Adeoye
+Come find out what it's all about and where you can contribute!

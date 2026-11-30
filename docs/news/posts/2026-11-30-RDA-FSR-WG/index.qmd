@@ -30,7 +30,7 @@ We'll walk through our Statement of Work, planned milestones and four task areas
 Our goal is to develop a shared approach to describing, representing and sharing FAIR Supporting Resources – including standards, tools, templates, services and practices – building on existing community efforts rather than duplicating them.
 Whether you're a researcher, data steward, infrastructure provider, repository or registry developer, or part of a FAIR-related initiative, we'd love to have you involved.
 
-📅 December 8, 2026: | 15:30 UTC
+📅 December 8, 2026: | 15:30 UTC\
 🔗 [Registration link](https://docs.google.com/forms/d/e/1FAIpQLSeTaJTk6SdVJCjskbPR7lWiJfUsmuU8GVj-hxQ0GZnzq5kalQ/viewform?usp=publish-editor)
 
 RDA FSR-WG Website: [https://www.rd-alliance.org/groups/fair-supporting-resources-working-group-fsr-wg/](https://www.rd-alliance.org/groups/fair-supporting-resources-working-group-fsr-wg/)

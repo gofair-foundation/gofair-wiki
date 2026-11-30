@@ -1,5 +1,5 @@
 ---
-title: "GO FAIR Family Day - November 26, 2026"
+title: "RDA FSR WG"
 categories:
   - CBP
   - Event

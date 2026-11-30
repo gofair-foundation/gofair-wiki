@@ -8,12 +8,12 @@ author:
   - name: Marvin Friedl
     orcid: 0009-0007-7713-900X
 date: 11-10-2026
-image: "/docs/img/GO FAIR Family_1000ppi.png"
+image: "/docs/img/RDA_Logo.png"
 draft: true
 draft-mode: unlinked
 ---
 --------------------------------------------------------------------
-![](/docs/img/GO FAIR Family_1000ppi.png){width="50%"}
+![](/docs/img/RDA_Logo.png){width="50%"}
 -------------------------------------------------------------------
 
 Interested in making FAIR implementation resources easier to find, compare and reuse? Join us!

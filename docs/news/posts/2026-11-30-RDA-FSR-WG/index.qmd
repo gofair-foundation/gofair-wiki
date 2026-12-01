@@ -3,7 +3,6 @@ title: "RDA FSR WG"
 categories:
   - CBP
   - Event
-  - GFF Fellows
 author: 
   - name: Marvin Friedl
     orcid: 0009-0007-7713-900X

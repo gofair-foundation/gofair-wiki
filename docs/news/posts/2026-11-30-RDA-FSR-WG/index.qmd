@@ -9,7 +9,7 @@ author:
     orcid: 0009-0007-7713-900X
 date: 11-10-2026
 image: "/docs/img/RDA_Logo.png"
-draft: true
+draft: false
 draft-mode: unlinked
 ---
 --------------------------------------------------------------------

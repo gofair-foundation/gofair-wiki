@@ -70,6 +70,46 @@ If you are interested you can add you name and topic in this <a href="https://do
   <media:content url="https://wiki.gofair.foundation/docs/img/GO FAIR Family_1000ppi.png" medium="image" type="image/png" height="50" width="144"/>
 </item>
 <item>
+  <title>RDA FSR WG</title>
+  <dc:creator>Marvin Friedl</dc:creator>
+  <link>https://wiki.gofair.foundation/docs/news/posts/2026-11-30-RDA-FSR-WG/</link>
+  <description><![CDATA[ 
+
+
+
+
+<table class="caption-top table">
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><img src="https://wiki.gofair.foundation/docs/img/RDA_Logo.png" class="img-fluid" style="width:50.0%"></td>
+</tr>
+</tbody>
+</table>
+<p>Interested in making FAIR implementation resources easier to find, compare and reuse? Join us!</p>
+<p>The RDA FAIR Supporting Resources Working Group (FSR-WG) is hosting an introductory welcome session on December 8, ahead of its 18-month work plan that starts in the new year.</p>
+<p>We’ll walk through our Statement of Work, planned milestones and four task areas:</p>
+<p>🔎 Landscape analysis – map and compare existing FAIR supporting resource collections and initiatives<br>
+🧩 Semantic alignment – developing a shared typology and classification approach<br>
+⚙️ Technical alignment – metadata, machine-readable representations and crosswalks<br>
+🚀 Recommendations and adoption – practical guidance and pathways for communities, registries and funders<br>
+</p>
+<p>Our goal is to develop a shared approach to describing, representing and sharing FAIR Supporting Resources – including standards, tools, templates, services and practices – building on existing community efforts rather than duplicating them. Whether you’re a researcher, data steward, infrastructure provider, repository or registry developer, or part of a FAIR-related initiative, we’d love to have you involved.</p>
+<p>📅 December 8, 2026: | 15:30 UTC<br>
+🔗 <a href="https://docs.google.com/forms/d/e/1FAIpQLSeTaJTk6SdVJCjskbPR7lWiJfUsmuU8GVj-hxQ0GZnzq5kalQ/viewform?usp=publish-editor">Registration link</a></p>
+<p>RDA FSR-WG Website: <a href="https://www.rd-alliance.org/groups/fair-supporting-resources-working-group-fsr-wg/">https://www.rd-alliance.org/groups/fair-supporting-resources-working-group-fsr-wg/</a></p>
+<p>RDA FAIR Supporting Resources Working Group Co-Chairs: Mijke Jetten, Barbara Magagna, Reyna Broadhurst, Lyndon Zass, Taoheed Adeoye Come find out what it’s all about and where you can contribute!</p>
+
+
+
+ ]]></description>
+  <category>CBP</category>
+  <category>Event</category>
+  <category>GFF Fellows</category>
+  <guid>https://wiki.gofair.foundation/docs/news/posts/2026-11-30-RDA-FSR-WG/</guid>
+  <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://wiki.gofair.foundation/docs/img/RDA_Logo.png" medium="image" type="image/png" height="94" width="144"/>
+</item>
+<item>
   <title>FDO Webinar</title>
   <dc:creator>Marvin Friedl</dc:creator>
   <link>https://wiki.gofair.foundation/docs/news/posts/2026-10-27-fdo-webinar/</link>
@@ -549,38 +589,6 @@ Gerhard (on behalf of Barbara)</p>
   <category>LIFES</category>
   <guid>https://wiki.gofair.foundation/docs/news/posts/2024-10-30-LIFES-network-meeting/</guid>
   <pubDate>Wed, 30 Oct 2024 00:00:00 GMT</pubDate>
-</item>
-<item>
-  <title>The I-ADOPT Variable Modeling Challenge 2</title>
-  <dc:creator>Barbara Magagna</dc:creator>
-  <link>https://wiki.gofair.foundation/docs/news/posts/2024-10-14-I-ADOPT-Challenge2/</link>
-  <description><![CDATA[ 
-
-
-
-
-<hr>
-<p>I-ADOPT is a candidate for an OGC standard. There are concrete plans to develop a semi-automatic I-ADOPT annotation service. In preparation, we would like to test the interoperability of I-ADOPT. We are pleased to share news with you about the I-ADOPT Variable Modeling Challenge outcome:</p>
-<p>The Challenge took place from 16 to 29 September 2024.</p>
-<p><strong>1st place</strong>: Anne Fouilloux and Jean Iaquinta (212.75 points)</p>
-<p><strong>2nd place</strong>: Andrea Tarallo, Martina Pulieri, Christina Di Muri e Jessica Titocci (206.5 points)</p>
-<p><strong>3rd place</strong>: Jörg Klausen, Morgan Silverman and Gao Chen (168.6 points)</p>
-<p>Runner-up contestants:</p>
-<p>Samantha Blakeman, Petra ten Hoopen, Saurav Kumar</p>
-<p>These people will automatically qualify for a share in the prize pot of our second challenge (details below).</p>
-<p>We decided to launch a <strong>second challenge</strong> that will take place</p>
-<p>from October 14 (10:00 CEST) to 18 (22:00 CEST)</p>
-<p>We have <strong>1000 Euro in the prize pool</strong> for the second challenge.</p>
-<p>There will be no single winner, but everyone contributing with at least 5 high-quality variable models will get an equal amount from the prize pot.* High-quality is defined by a variable that scores 12 points or higher.</p>
-<p><img src="https://wiki.gofair.foundation/docs/news/posts/2024-10-14-I-ADOPT-Challenge2/modeling.jpg" class="img-fluid"></p>
-<p>Are you interested in joining the second challenge? More information on <a href="https://i-adopt.github.io/challenge.html">https://i-adopt.github.io/challenge.html</a>.</p>
-
-
-
- ]]></description>
-  <category>I-ADOPT</category>
-  <guid>https://wiki.gofair.foundation/docs/news/posts/2024-10-14-I-ADOPT-Challenge2/</guid>
-  <pubDate>Mon, 14 Oct 2024 00:00:00 GMT</pubDate>
 </item>
 </channel>
 </rss>

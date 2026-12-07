@@ -1,21 +1,23 @@
 ---
-title: "RDA FSR WG"
+title: "FDO Webinar"
 categories:
-  - CBP
   - Event
 author: 
   - name: Marvin Friedl
     orcid: 0009-0007-7713-900X
-date: 12-01-2026
+date: 12-07-2026
 image: "/docs/img/FAIRDOFORUM-logo.png"
-draft: true
+draft: false
 draft-mode: unlinked
 ---
 --------------------------------------------------------------------
 ![](/docs/img/FAIRDOFORUM-logo.png){fig-align="left" width="100%" fig-alt="FDO Forum Logo."}
 --------------------------------------------------------------------
 
-This is a reminder about the Webinar on 9.12.2026 where Erik Schultes will present insights of the relation between FDOs and AI with the title “FDOs for content, permission and Operations”.  
-The webpage has more information about Erik’s presentation, please look here: [https://fairdo.org/events/calendar/](https://fairdo.org/events/calendar/)  
-This webinar will start at 15.00 CET (ignore CEST where it may appear).  
-Please register here: [https://gwdg.zoom.us/meeting/register/89vyd_ozTmSjlDEOyQqbLQ](https://gwdg.zoom.us/meeting/register/89vyd_ozTmSjlDEOyQqbLQ)  
+On 9.12.2026 an FDO Webinar will take place where Erik Schultes will present insights of the relation between FDOs and AI with the title “FDOs for content, permission and Operations”.
+
+The webpage has more information about Erik’s presentation, please look here: [https://fairdo.org/events/calendar/](https://fairdo.org/events/calendar/)
+
+This webinar will start at 15.00 CET (ignore CEST where it may appear).
+
+Please register here: [https://gwdg.zoom.us/meeting/register/89vyd_ozTmSjlDEOyQqbLQ](https://gwdg.zoom.us/meeting/register/89vyd_ozTmSjlDEOyQqbLQ)

@@ -34,6 +34,10 @@
     ]
   },
   {
+    "listing": "/docs/guide/index.html",
+    "items": []
+  },
+  {
     "listing": "/index.html",
     "items": [
       "/docs/news/posts/2026-11-30-RDA-FSR-WG/index.html",
@@ -66,9 +70,5 @@
       "/docs/news/posts/2024-02-05-nanodash-update/index.html",
       "/docs/news/posts/2024-02-05-fip-wizard-update/index.html"
     ]
-  },
-  {
-    "listing": "/docs/guide/index.html",
-    "items": []
   }
 ]

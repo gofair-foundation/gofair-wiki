@@ -15,7 +15,36 @@
 <link>https://wiki.gofair.foundation/docs/news/</link>
 </image>
 <generator>quarto-1.11.9</generator>
-<lastBuildDate>Tue, 01 Dec 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 00:00:00 GMT</lastBuildDate>
+<item>
+  <title>FDO Webinar</title>
+  <dc:creator>Marvin Friedl</dc:creator>
+  <link>https://wiki.gofair.foundation/docs/news/posts/2026-12-07-fdo/</link>
+  <description><![CDATA[ 
+
+
+
+
+<table class="caption-top table">
+<tbody>
+<tr class="odd">
+<td><img src="https://wiki.gofair.foundation/docs/img/FAIRDOFORUM-logo.png" class="img-fluid quarto-figure quarto-figure-left" style="width:100.0%" alt="FDO Forum Logo."></td>
+</tr>
+</tbody>
+</table>
+<p>On 9.12.2026 an FDO Webinar will take place where Erik Schultes will present insights of the relation between FDOs and AI with the title “FDOs for content, permission and Operations”.</p>
+<p>The webpage has more information about Erik’s presentation, please look here: <a href="https://fairdo.org/events/calendar/">https://fairdo.org/events/calendar/</a></p>
+<p>This webinar will start at 15.00 CET (ignore CEST where it may appear).</p>
+<p>Please register here: <a href="https://gwdg.zoom.us/meeting/register/89vyd_ozTmSjlDEOyQqbLQ">https://gwdg.zoom.us/meeting/register/89vyd_ozTmSjlDEOyQqbLQ</a></p>
+
+
+
+ ]]></description>
+  <category>Event</category>
+  <guid>https://wiki.gofair.foundation/docs/news/posts/2026-12-07-fdo/</guid>
+  <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://wiki.gofair.foundation/docs/img/FAIRDOFORUM-logo.png" medium="image" type="image/png" height="22" width="144"/>
+</item>
 <item>
   <title>RDA FSR WG</title>
   <dc:creator>Marvin Friedl</dc:creator>
@@ -565,29 +594,6 @@ Gerhard (on behalf of Barbara)</p>
   <category>LIFES</category>
   <guid>https://wiki.gofair.foundation/docs/news/posts/2024-11-28-LIFES-network-meeting/</guid>
   <pubDate>Thu, 28 Nov 2024 00:00:00 GMT</pubDate>
-</item>
-<item>
-  <title>LIFES Network Meeting</title>
-  <dc:creator>Norbert van Dijk</dc:creator>
-  <link>https://wiki.gofair.foundation/docs/news/posts/2024-10-30-LIFES-network-meeting/</link>
-  <description><![CDATA[ 
-
-
-
-
-<hr>
-<p><img src="https://wiki.gofair.foundation/docs/news/posts/2024-10-30-LIFES-network-meeting/LIFES-network-meeting.jpg" class="img-fluid"></p>
-<hr>
-<p>See event published <a href="https://www.linkedin.com/events/faircapacitybuilding-growingthe7255509929854210048/">here</a> on linkedIn for details.</p>
-<hr>
-
-
-
- ]]></description>
-  <category>FAIR and Equitable Science</category>
-  <category>LIFES</category>
-  <guid>https://wiki.gofair.foundation/docs/news/posts/2024-10-30-LIFES-network-meeting/</guid>
-  <pubDate>Wed, 30 Oct 2024 00:00:00 GMT</pubDate>
 </item>
 </channel>
 </rss>

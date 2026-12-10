@@ -1,0 +1,21 @@
+---
+title: "FIP & Nanopublications Q&A Session"
+categories:
+  - Event
+  - CBP
+author: 
+  - name: Marvin Friedl
+    orcid: 0009-0007-7713-900X
+date: 12-10-2026
+image: "/docs/media/FIP_icon.png"
+draft: false
+draft-mode: unlinked
+---
+---
+![](/docs/media/FIP_icon.png){width="15%" fig-alt="FIP Icon."}
+
+On December 17 we will be hosting a Q&A Session FAIR Implementation Profiles (FIPs) and Nanopublications.
+
+📅 December 17, 2026: | 12:00 CET
+
+Please use the following link if you want to join: [https://us02web.zoom.us/meeting/register/dLKIbADzSlCczGY0ug0Pmw](https://us02web.zoom.us/meeting/register/dLKIbADzSlCczGY0ug0Pmw)

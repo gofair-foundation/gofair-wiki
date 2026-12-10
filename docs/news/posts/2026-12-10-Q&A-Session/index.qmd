@@ -13,6 +13,7 @@ draft-mode: unlinked
 ---
 ---
 ![](/docs/media/FIP_icon.png){width="15%" fig-alt="FIP Icon."}
+---
 
 On December 17 we will be hosting a Q&A Session on FAIR Implementation Profiles (FIPs) and Nanopublications.
 

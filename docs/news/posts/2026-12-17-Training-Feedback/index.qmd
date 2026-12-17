@@ -16,7 +16,7 @@ draft-mode: unlinked
 
 Attention former trainees!\
 
-We am reaching out to all those who have participated in one or more GFF courses on FAIR over the last two years.
+We are reaching out to all those who have participated in one or more GFF courses on FAIR over the last two years.
 Your input is essential in helping us evaluate our current offerings and shape future training activities.
 Whether you attended online, trainer-led sessions or used the GFF e-learning platform independently, we would greatly appreciate a few minutes of your time to share your experience.\
 

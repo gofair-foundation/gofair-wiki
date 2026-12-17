@@ -6,18 +6,21 @@ categories:
 author: 
   - name: Marvin Friedl
     orcid: 0009-0007-7713-900X
-date: 12-10-2026
-image: "/docs/media/FIP_icon.png"
+date: 12-17-2026
+image: "docs/img/GFF_website 1000ppi.webp"
 draft: true
 draft-mode: unlinked
 ---
 --------------------------------------------------------------------
-![](/docs/media/GFF_website 1000ppi.webp){fig-align="left" width="15%" fig-alt="FIP Icon."}
+![](docs/img/GFF_website 1000ppi.webp){fig-align="left" width="15%" fig-alt="GO FAIR Foundation Logo"}
 --------------------------------------------------------------------
 
-Attention former Trainees!\
-We am reaching out to all those who have participated in one or more GFF courses on FAIR over the last two years.\
-Your input is essential in helping us evaluate our current offerings and shape future training activities. Whether you attended online, trainer-led sessions or used the GFF e-learning platform independently, we would greatly appreciate a few minutes of your time to share your experience.
+Attention former trainees!\
+
+We am reaching out to all those who have participated in one or more GFF courses on FAIR over the last two years.
+Your input is essential in helping us evaluate our current offerings and shape future training activities.
+Whether you attended online, trainer-led sessions or used the GFF e-learning platform independently, we would greatly appreciate a few minutes of your time to share your experience.\
+
 Complete the short survey [here](https://docs.google.com/forms/d/e/1FAIpQLSdwQNah3BNP2Ol8xkFSwiDlBAaD850JQla4HZbpBYElBVFDqA/viewform).
 
 Please submit your responses by December 23. Thank you for helping us improve!

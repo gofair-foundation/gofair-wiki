@@ -8,11 +8,11 @@ author:
     orcid: 0009-0007-7713-900X
 date: 12-17-2026
 image: "docs/img/GFF_website 1000ppi.webp"
-draft: true
+draft: false
 draft-mode: unlinked
 ---
 --------------------------------------------------------------------
-![](docs/img/GFF_website 1000ppi.webp){fig-align="left" width="15%" fig-alt="GO FAIR Foundation Logo"}
+![](/docs/img/GFF_website 1000ppi.webp){fig-align="left" width="15%" fig-alt="GO FAIR Foundation Logo"}
 --------------------------------------------------------------------
 
 Attention former trainees!\

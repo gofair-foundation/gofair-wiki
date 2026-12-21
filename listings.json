@@ -2,6 +2,7 @@
   {
     "listing": "/docs/news/index.html",
     "items": [
+      "/docs/news/posts/2026-12-21-FSR-Deep-Dive/index.html",
       "/docs/news/posts/2026-12-17-Training-Feedback/index.html",
       "/docs/news/posts/2026-12-10-QA-Session/index.html",
       "/docs/news/posts/2026-12-07-fdo/index.html",
@@ -43,6 +44,7 @@
   {
     "listing": "/index.html",
     "items": [
+      "/docs/news/posts/2026-12-21-FSR-Deep-Dive/index.html",
       "/docs/news/posts/2026-12-17-Training-Feedback/index.html",
       "/docs/news/posts/2026-12-10-QA-Session/index.html",
       "/docs/news/posts/2026-12-07-fdo/index.html",

@@ -1,0 +1,23 @@
+---
+title: "FSR Type Deep Dive"
+categories:
+  - Event
+author: 
+  - name: Marvin Friedl
+    orcid: 0009-0007-7713-900X
+date: 12-21-2026
+image: "/docs/img/GFF_website 1000ppi.webp"
+draft: true
+draft-mode: unlinked
+---
+--------------------------------------------------------------------
+![](/docs/img/GFF_website 1000ppi.webp){fig-align="left" width="25%" fig-alt="GO FAIR Foundation Logo"}
+--------------------------------------------------------------------
+
+Starting next year, we will begin hosting monthly FSR Type Deep Dive Sessions, and we are currently organizing the first one.
+
+Please select all the dates that work for you (here)[https://rallly.co/invite/HwUwGlTuamoV] by December 23rd to help us schedule the session.
+
+This upcoming session will focus on the top three categories: FAIR Data Policy, FAIR Specification, and FAIR Supporting Technology. We will discuss which subtypes should be included in these categories and brainstorm new useful types.
+
+This is your chance to co-shape the FSR Typology!

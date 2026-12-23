@@ -1,0 +1,45 @@
+---
+title: "FSR Type Deep Dive"
+categories:
+  - Event
+author: 
+  - name: Marvin Friedl
+    orcid: 0009-0007-7713-900X
+date: 12-23-2026
+image: "/docs/img/GFF_website 1000ppi.webp"
+draft: true
+draft-mode: unlinked
+---
+--------------------------------------------------------------------
+![](/docs/img/GFF_website 1000ppi.webp){fig-align="left" width="25%" fig-alt="GO FAIR Foundation Logo"}
+--------------------------------------------------------------------
+
+FAIR Supporting Resource (FSR) Type Deep Dive Sessions! 🚀
+  
+Next year we will launch every month a FSR Type Deep Dive Session. Our initial focus will be on the 12 FAIR Enabling Resource (FER) Types used in the FAIR Implementation Profile (FIP) environment developed by the GO FAIR Foundation.
+  
+How it works: To keep each session focused and productive, we will announce the specific FER type one month in advance. This gives practitioners working with FER instances time to gather real-world edge cases and modeling challenges ahead of the call.
+  
+Why it matters: Outcomes from these sessions will directly feed into the RDA FAIR Supporting Resources Working Group (FSR WG)—helping us build: 
+  
+🔹 An FSR Type Decision Tree 
+  
+🔹 Best-practice metadata guidelines 
+  
+🔹 FAIR assessment criteria (building on the FIP Check questions)
+  
+Join Session #1: We are kicking things off with the top-level categories: FAIR Data Policies, FAIR Specification, and FAIR Supporting Technology. Together, we will examine their names, definitions, existing and missing subtypes, and hierarchies.
+  
+👉 How to get involved:
+  
+Pick a date: Fill out the Doodle poll so we can find a time that works for everyone: https://lnkd.in/dxK-pxXR 
+  
+Share your edge cases: Add your comments and issues directly on GitHub (where all session results will also be documented): https://lnkd.in/dSXbMfkr (look at issues 17, 18 and 47)
+  
+Useful links & background: 
+  
+• 12 FER Types Typology: https://lnkd.in/dCXM3cW8
+  
+• RDA FSR Working Group: https://lnkd.in/d9uvZFMD 
+  
+• FIP Check Questions: https://lnkd.in/d6ZhTvtx

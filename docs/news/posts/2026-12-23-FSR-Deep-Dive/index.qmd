@@ -7,7 +7,7 @@ author:
     orcid: 0009-0007-7713-900X
 date: 12-23-2026
 image: "/docs/img/GFF_website 1000ppi.webp"
-draft: true
+draft: false
 draft-mode: unlinked
 ---
 --------------------------------------------------------------------
@@ -31,15 +31,17 @@ Why it matters: Outcomes from these sessions will directly feed into the RDA FAI
 Join Session #1: We are kicking things off with the top-level categories: FAIR Data Policies, FAIR Specification, and FAIR Supporting Technology. Together, we will examine their names, definitions, existing and missing subtypes, and hierarchies.
   
 👉 How to get involved:
+
+Session #1 takes place on **January 21, 13:00 CET**
   
-Pick a date: Fill out the Doodle poll so we can find a time that works for everyone: https://lnkd.in/dxK-pxXR 
+Fill out the registratiion form [here](https://us02web.zoom.us/meeting/register/_8BRpc3YRmqVyOeSWDM0Qg)
   
-Share your edge cases: Add your comments and issues directly on GitHub (where all session results will also be documented): https://lnkd.in/dSXbMfkr (look at issues 17, 18 and 47)
+Share your edge cases: Add your comments and issues directly on [GitHub](https://github.com/gofair-foundation/FSR-Typology/issues/) (where all session results will also be documented, look at issues 17, 18 and 47)
   
 Useful links & background: 
   
-• 12 FER Types Typology: https://lnkd.in/dCXM3cW8
+• [12 FER Types Typology](https://nanodash.knowledgepixels.com/resource?38&id=https://w3id.org/fair/fip/terms/FIP-Ontology&context=https://w3id.org/spaces/FAIR-Implementation-Space#fsr-typology)
   
-• RDA FSR Working Group: https://lnkd.in/d9uvZFMD 
+• [RDA FSR Working Group](https://www.rd-alliance.org/groups/fair-supporting-resources-working-group-fsr-wg/activity/)
   
-• FIP Check Questions: https://lnkd.in/d6ZhTvtx
+• [FIP Check Questions](https://github.com/go-fair-us/fip-check/blob/main/README.md)
